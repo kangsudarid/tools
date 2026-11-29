@@ -25,7 +25,7 @@ const dmMono = DM_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://tools.sudar.web.id"),
-  title: { default: "Sudar Tools - Tiny tools for annoying tasks", template: "%s - Ujjwal Tools" },
+  title: { default: "Sudar Tools - Tiny tools for annoying tasks", template: "%s - Sudar Tools" },
   description: "Small, useful tools for everyday, developer, document, and creative tasks. Private by default, with local processing whenever possible.",
   applicationName: "Sudar Tools",
   icons: {
