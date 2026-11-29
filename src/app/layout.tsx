@@ -86,8 +86,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <div className="footer-inner">
             <span>Small tools for annoying tasks.</span>
             <nav className="footer-links" aria-label="External links">
-              <a href="https://sudar.web.id" target="_blank" rel="noopener noreferrer">Portfolio</a>
-              <a href="https://sudar.web.id" target="_blank" rel="noopener noreferrer">Blog</a>
+              <a href="https://www.sudar.web.id" target="_blank" rel="noopener noreferrer">Portfolio</a>
+              <a href="https://www.sudar.web.id/blog" target="_blank" rel="noopener noreferrer">Blog</a>
               <a href="https://status.sudar.web.id" target="_blank" rel="noopener noreferrer">Status</a>
             </nav>
           </div>
